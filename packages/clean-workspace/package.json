@@ -1,0 +1,45 @@
+{
+  "name": "clean-workspace",
+  "version": "1.0.0",
+  "description": "Prevent AI agent temporary file clutter by isolating scratch files upfront and safely cleaning only self-created temp artifacts (Skill + companion always-on Rule). Cross-platform installer.",
+  "type": "module",
+  "bin": {
+    "clean-workspace": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skills/",
+    "LICENSE",
+    "README.md",
+    "rules/"
+  ],
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "agent-rules",
+    "clean-workspace",
+    "skill-md",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "author": "Bio-innovator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bio-innovator/clarity-skills.git",
+    "directory": "packages/clean-workspace"
+  },
+  "homepage": "https://github.com/Bio-innovator/clarity-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Bio-innovator/clarity-skills/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Bio-innovator"
+  }
+}

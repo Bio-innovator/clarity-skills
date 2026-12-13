@@ -1,0 +1,44 @@
+{
+  "name": "deep-web-research",
+  "version": "1.0.0",
+  "description": "Two-stage AI agent deep web research skill with S/A/B/C source grading, cross-source verification, and search trace reporting. Cross-platform installer for 8+ AI agent platforms.",
+  "type": "module",
+  "bin": {
+    "deep-web-research": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skills/",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "deep-research",
+    "fact-check",
+    "skill-md",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "author": "Bio-innovator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bio-innovator/clarity-skills.git",
+    "directory": "packages/deep-web-research"
+  },
+  "homepage": "https://github.com/Bio-innovator/clarity-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Bio-innovator/clarity-skills/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Bio-innovator"
+  }
+}

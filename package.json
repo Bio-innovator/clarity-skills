@@ -1,0 +1,13 @@
+{
+  "name": "clarity-skills-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo for clarity-skills (5 standalone AI agent skill packages + 1 suite CLI package)",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-packages.mjs",
+    "verify": "node scripts/verify-all.mjs"
+  },
+  "author": "Bio-innovator",
+  "license": "MIT"
+}

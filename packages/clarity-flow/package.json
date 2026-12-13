@@ -1,0 +1,44 @@
+{
+  "name": "clarity-flow",
+  "version": "1.0.0",
+  "description": "Turn scattered ideas into an executable plan via a six-stage AI agent loop (Capture -> Structure -> Clarify -> Advocate -> Plan -> Compound). Cross-platform installer for 8+ AI agent platforms.",
+  "type": "module",
+  "bin": {
+    "clarity-flow": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skills/",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "planning",
+    "clarity-flow",
+    "skill-md",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "author": "Bio-innovator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bio-innovator/clarity-skills.git",
+    "directory": "packages/clarity-flow"
+  },
+  "homepage": "https://github.com/Bio-innovator/clarity-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Bio-innovator/clarity-skills/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Bio-innovator"
+  }
+}

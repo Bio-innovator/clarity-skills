@@ -1,0 +1,49 @@
+{
+  "name": "clarity-skills",
+  "version": "1.0.0",
+  "description": "Cross-platform AI agent workflow skills & companion rules suite (clarity-flow, deep-web-research, round-memory, decision-summary, clean-workspace) for Antigravity, Claude Code, Codex, Cursor, OpenCode, Gemini CLI, WorkBuddy, and DeepSeek Harness (dsh).",
+  "type": "module",
+  "bin": {
+    "clarity-skills": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skills/",
+    "LICENSE",
+    "README.md",
+    "rules/"
+  ],
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "skill-md",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "opencode",
+    "gemini-cli",
+    "workbuddy",
+    "deepseek-harness",
+    "dsh"
+  ],
+  "author": "Bio-innovator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bio-innovator/clarity-skills.git",
+    "directory": "packages/clarity-skills"
+  },
+  "homepage": "https://github.com/Bio-innovator/clarity-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Bio-innovator/clarity-skills/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Bio-innovator"
+  }
+}

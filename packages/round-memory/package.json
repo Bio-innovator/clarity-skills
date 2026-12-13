@@ -1,0 +1,44 @@
+{
+  "name": "round-memory",
+  "version": "1.0.0",
+  "description": "Three-tier project memory skill (NOW.md, PROFILE.md, tasks/) with Coordinator/Specialist multi-conversation boundaries for AI agents. Cross-platform installer for 8+ AI agent platforms.",
+  "type": "module",
+  "bin": {
+    "round-memory": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skills/",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "memory",
+    "round-memory",
+    "skill-md",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "author": "Bio-innovator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bio-innovator/clarity-skills.git",
+    "directory": "packages/round-memory"
+  },
+  "homepage": "https://github.com/Bio-innovator/clarity-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Bio-innovator/clarity-skills/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Bio-innovator"
+  }
+}
