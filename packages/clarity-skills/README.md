@@ -49,7 +49,7 @@ npx clarity-skills list
 Full documentation, bilingual guide, and real-world workflow examples live in the main repository:
 
 - GitHub: [https://github.com/Bio-innovator/clarity-skills](https://github.com/Bio-innovator/clarity-skills)
-- Sponsor: [https://github.com/sponsors/Bio-innovator](https://github.com/sponsors/Bio-innovator)
+- Sponsor: [https://afdian.com/a/bio-innovator](https://afdian.com/a/bio-innovator)
 
 ## License
 

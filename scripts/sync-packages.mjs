@@ -7,7 +7,7 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const VERSION = '1.0.0';
 const AUTHOR = 'Bio-innovator';
 const REPO_URL = 'https://github.com/Bio-innovator/clarity-skills';
-const FUNDING_URL = 'https://github.com/sponsors/Bio-innovator';
+const FUNDING_URL = 'https://afdian.com/a/bio-innovator';
 
 const PACKAGE_SPECS = [
   {
@@ -239,7 +239,7 @@ for (const spec of PACKAGE_SPECS) {
       url: `${REPO_URL}/issues`,
     },
     funding: {
-      type: 'github',
+      type: 'afdian',
       url: FUNDING_URL,
     },
   };

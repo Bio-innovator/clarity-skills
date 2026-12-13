@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-Bio--innovator-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/Bio-innovator)
+[![通过爱发电赞助](https://img.shields.io/badge/Sponsor-%E7%88%B1%E5%8F%91%E7%94%B5-946ce6)](https://afdian.com/a/bio-innovator)
 
 ---
 
@@ -103,6 +103,6 @@ node scripts/verify-all.mjs      # 运行隐私/去耦合检查 + 6 包 npm pack
 
 ## 赞助与开源协议
 
-如果这套工作流帮你的 AI Agent 省下了大量沟通与返工时间，欢迎点个 Star 或通过 [GitHub Sponsors](https://github.com/sponsors/Bio-innovator) 支持维护。
+如果这套工作流帮你的 AI Agent 省下了大量沟通与返工时间，欢迎点个 Star 或通过 [爱发电](https://afdian.com/a/bio-innovator) 支持维护。
 
 MIT © [Bio-innovator](https://github.com/Bio-innovator)

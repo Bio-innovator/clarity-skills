@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-Bio--innovator-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/Bio-innovator)
+[![Sponsor via Afdian](https://img.shields.io/badge/Sponsor-Afdian-946ce6)](https://afdian.com/a/bio-innovator)
 
 ---
 
@@ -112,6 +112,6 @@ node scripts/verify-all.mjs      # Run privacy check, npm pack --dry-run, and 8+
 
 ## Support & License
 
-If these workflows save you time or tokens, consider starring the repository or supporting development via [GitHub Sponsors](https://github.com/sponsors/Bio-innovator).
+If these workflows save you time or tokens, consider starring the repository or supporting development via [Afdian](https://afdian.com/a/bio-innovator).
 
 MIT © [Bio-innovator](https://github.com/Bio-innovator)
